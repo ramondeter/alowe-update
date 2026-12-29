@@ -1,0 +1,4 @@
+{
+  "raw": "{\"build\":93,\"version\":\"0.7.3\",\"notes\":\"Yeni sürümler artık kendiliğinden iner. Aynı sunucudakiler doğrudan bağlanır, gecikme düşer. Kumandada ortak sıra var ve açılan bağlantı oyunu bölmez. Mikrofon, ses ve bas-konuş kısa ses verir. Rahatsız etmeyin ve Görünmez eklendi. Yeni logo.\",\"files\":{\"android-arm\":{\"name\":\"ALOWE-Android-eski-telefon.apk\",\"size\":32468488,\"hash\":\"83250c4a1964aee15755d38b21cfae6c275b0adebb295ef1f007e4d536d5d228\"},\"android-arm64\":{\"name\":\"ALOWE-Android.apk\",\"size\":45145598,\"hash\":\"3b08a7105ee70527768250912321457388a4c62296f4666928bde7af1eddc821\"},\"windows\":{\"name\":\"ALOWE-Kurulum.exe\",\"size\":21329667,\"hash\":\"96dc11b2ae649a1bc9334c768638fb78070eac5a31244b518760d314fcd66b27\"}}}",
+  "sig": "469ddecb617ce21e60c1201a76e8bf004694381e9d304b291fd74de419dc5e8d7f7430ee5c6f5d45f3127e229ee1eba1c0f2fbb48039613a256484930f731207"
+}
